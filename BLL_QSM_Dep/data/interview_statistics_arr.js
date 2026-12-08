@@ -4,7 +4,7 @@ let interview_statistics_arr = `[
         "Dest": "AMS",
         "AirlineCode": "KL",
         "completed_interviews": 5,
-        "download_time": "08-12-2026 22:37:36"
+        "download_time": "08-12-2026 23:43:48"
     },
     {
         "Interview_Date": "2023-02-01",
