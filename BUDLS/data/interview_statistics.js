@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "10-12-2026 18:52:53"
+        "download_time": "10-12-2026 19:38:53"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10138,6 +10138,12 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "BRS",
         "AirlineCode": "FR",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "BRS",
+        "AirlineCode": "Fr",
         "completed_interviews": 1
     },
     {
@@ -10162,7 +10168,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
-        "completed_interviews": 3
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-12-10",
@@ -10178,6 +10184,12 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "ICN",
+        "AirlineCode": "KE",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "LPL",
         "AirlineCode": "EZY3377",
         "completed_interviews": 2
@@ -10186,7 +10198,13 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "LTN",
         "AirlineCode": "W6",
-        "completed_interviews": 4
+        "completed_interviews": 8
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "MAN",
+        "AirlineCode": "LS",
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-10",
@@ -10204,7 +10222,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "NCL",
         "AirlineCode": "LS",
-        "completed_interviews": 3
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-12-10",
@@ -10246,6 +10264,12 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "WAW",
         "AirlineCode": "Lo",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "ZRH",
+        "AirlineCode": "LX",
         "completed_interviews": 1
     }
 ]    
