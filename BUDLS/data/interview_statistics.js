@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "10-12-2026 17:38:52"
+        "download_time": "10-12-2026 18:52:53"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10118,8 +10118,26 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "AMS",
+        "AirlineCode": "KL",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "BEG",
         "AirlineCode": "Ju",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "BHX",
+        "AirlineCode": "LS",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "BRS",
+        "AirlineCode": "FR",
         "completed_interviews": 1
     },
     {
@@ -10132,6 +10150,12 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "BSL",
         "AirlineCode": "W6",
+        "completed_interviews": 5
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "CDG",
+        "AirlineCode": "AF",
         "completed_interviews": 5
     },
     {
@@ -10178,6 +10202,18 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "NCL",
+        "AirlineCode": "LS",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "PEK",
+        "AirlineCode": "CA",
+        "completed_interviews": 10
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "PRG",
         "AirlineCode": "FR",
         "completed_interviews": 4
@@ -10204,6 +10240,12 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "WAW",
         "AirlineCode": "LO",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "WAW",
+        "AirlineCode": "Lo",
         "completed_interviews": 1
     }
 ]    
