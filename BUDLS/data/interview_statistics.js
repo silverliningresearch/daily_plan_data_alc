@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "10-12-2026 19:38:53"
+        "download_time": "10-12-2026 20:38:20"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10190,6 +10190,30 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "IST",
+        "AirlineCode": "TK",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "LGW",
+        "AirlineCode": "EZY8733",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "LHR",
+        "AirlineCode": "BA",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "LHR",
+        "AirlineCode": "Ba",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "LPL",
         "AirlineCode": "EZY3377",
         "completed_interviews": 2
@@ -10203,7 +10227,19 @@ let interview_statistics = `[
     {
         "Interview_Date": "2026-12-10",
         "Dest": "MAN",
+        "AirlineCode": "FR",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "MAN",
         "AirlineCode": "LS",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "MAN",
+        "AirlineCode": "Ls",
         "completed_interviews": 1
     },
     {
@@ -10256,6 +10292,18 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-10",
+        "Dest": "TLV",
+        "AirlineCode": "6h",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-10",
+        "Dest": "TLV",
+        "AirlineCode": "LY",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-10",
         "Dest": "WAW",
         "AirlineCode": "LO",
         "completed_interviews": 1
@@ -10270,7 +10318,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "ZRH",
         "AirlineCode": "LX",
-        "completed_interviews": 1
+        "completed_interviews": 2
     }
 ]    
 
