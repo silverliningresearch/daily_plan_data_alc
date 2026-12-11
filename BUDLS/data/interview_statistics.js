@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "11-12-2026 16:38:27"
+        "download_time": "11-12-2026 17:56:34"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10270,7 +10270,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "PEK",
         "AirlineCode": "CA",
-        "completed_interviews": 9
+        "completed_interviews": 8
     },
     {
         "Interview_Date": "2026-12-10",
@@ -10340,6 +10340,12 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-11",
+        "Dest": "BLQ",
+        "AirlineCode": "FR",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-11",
         "Dest": "BSL",
         "AirlineCode": "EZS1211",
         "completed_interviews": 1
@@ -10349,6 +10355,12 @@ let interview_statistics = `[
         "Dest": "CAI",
         "AirlineCode": "MS",
         "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-11",
+        "Dest": "CDG",
+        "AirlineCode": "AF",
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-11",
@@ -10372,7 +10384,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-11",
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
-        "completed_interviews": 4
+        "completed_interviews": 5
     },
     {
         "Interview_Date": "2026-12-11",
@@ -10406,9 +10418,15 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-11",
+        "Dest": "MXP",
+        "AirlineCode": "W4",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-11",
         "Dest": "PEK",
         "AirlineCode": "CA",
-        "completed_interviews": 1
+        "completed_interviews": 2
     },
     {
         "Interview_Date": "2026-12-11",
@@ -10432,7 +10450,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-11",
         "Dest": "TIA",
         "AirlineCode": "W6",
-        "completed_interviews": 2
+        "completed_interviews": 3
     },
     {
         "Interview_Date": "2026-12-11",
