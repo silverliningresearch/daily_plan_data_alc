@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "12-12-2026 13:51:26"
+        "download_time": "12-12-2026 14:38:20"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10504,13 +10504,31 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-12",
         "Dest": "DOH",
         "AirlineCode": "Qr",
-        "completed_interviews": 2
+        "completed_interviews": 3
     },
     {
         "Interview_Date": "2026-12-12",
         "Dest": "DUB",
         "AirlineCode": "FR",
         "completed_interviews": 4
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "DXB",
+        "AirlineCode": "Ek",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "DXB",
+        "AirlineCode": "QR",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "DXB",
+        "AirlineCode": "Qr",
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-12",
@@ -10522,7 +10540,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-12",
         "Dest": "HRG",
         "AirlineCode": "QU",
-        "completed_interviews": 2
+        "completed_interviews": 3
     },
     {
         "Interview_Date": "2026-12-12",
@@ -10541,6 +10559,12 @@ let interview_statistics = `[
         "Dest": "LCA",
         "AirlineCode": "W6",
         "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "LGW",
+        "AirlineCode": "W6",
+        "completed_interviews": 4
     },
     {
         "Interview_Date": "2026-12-12",
@@ -10565,6 +10589,12 @@ let interview_statistics = `[
         "Dest": "TLV",
         "AirlineCode": "W6",
         "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "W6 2222",
+        "AirlineCode": "W6",
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-12",
