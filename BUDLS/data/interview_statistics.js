@@ -4,7 +4,7 @@ let interview_statistics = `[
         "Dest": "EMPTY",
         "AirlineCode": "EMPTY",
         "completed_interviews": 1,
-        "download_time": "12-12-2026 12:38:17"
+        "download_time": "12-12-2026 13:51:26"
     },
     {
         "Interview_Date": "2025-12-04",
@@ -10330,7 +10330,7 @@ let interview_statistics = `[
         "Interview_Date": "2026-12-10",
         "Dest": "WRO",
         "AirlineCode": "W6",
-        "completed_interviews": 2
+        "completed_interviews": 1
     },
     {
         "Interview_Date": "2026-12-10",
@@ -10496,9 +10496,87 @@ let interview_statistics = `[
     },
     {
         "Interview_Date": "2026-12-12",
+        "Dest": "DOH",
+        "AirlineCode": "QR",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "DOH",
+        "AirlineCode": "Qr",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "DUB",
+        "AirlineCode": "FR",
+        "completed_interviews": 4
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "FCO",
+        "AirlineCode": "W6",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "HRG",
+        "AirlineCode": "QU",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "IST",
+        "AirlineCode": "TK",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "KUT",
+        "AirlineCode": "W6",
+        "completed_interviews": 4
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "LCA",
+        "AirlineCode": "W6",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
         "Dest": "LTN",
         "AirlineCode": "W6",
-        "completed_interviews": 5
+        "completed_interviews": 6
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "MAN",
+        "AirlineCode": "FR",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "MLA",
+        "AirlineCode": "FR",
+        "completed_interviews": 3
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "TLV",
+        "AirlineCode": "W6",
+        "completed_interviews": 2
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "WAW",
+        "AirlineCode": "Lo",
+        "completed_interviews": 1
+    },
+    {
+        "Interview_Date": "2026-12-12",
+        "Dest": "WRO",
+        "AirlineCode": "W6",
+        "completed_interviews": 1
     }
 ]    
 
